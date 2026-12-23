@@ -7,3 +7,5 @@ print(os.path.exists("D:\git tutorials\src"))  #checks if a file or folder exist
 print(os.path.isfile("D:\git tutorials\src"))  #os.path.isdir(path) — checks whether a path is a file or a directory.
 # output; True
 # output; False
+
+#end of file
